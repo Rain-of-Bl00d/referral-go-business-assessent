@@ -1,0 +1,39 @@
+.notfound-wrapper {
+  min-height: 100vh;
+  background: #eef2f7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.notfound-content {
+  text-align: center;
+  padding: 2rem;
+}
+
+.notfound-code {
+  font-size: 4rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.notfound-message {
+  font-size: 1rem;
+  color: #374151;
+  margin-bottom: 1.25rem;
+}
+
+.notfound-link {
+  display: inline-block;
+  color: #5b5ef6;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: opacity 0.15s;
+}
+
+.notfound-link:hover {
+  opacity: 0.75;
+  text-decoration: underline;
+}
